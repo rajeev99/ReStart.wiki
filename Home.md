@@ -2,7 +2,7 @@ Welcome to the ReStart wiki!
 
 Topics of Data Engineering-
 
-- SQL
+- [SQL](https://github.com/rajeev99/ReStart/wiki/SQL-Related-Topics)
 - Distributed Storage Fundamentals
 - Distributed Processing Fundamentals
 - Apache Spark
