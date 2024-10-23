@@ -1,0 +1,1 @@
+https://learning-everyday.notion.site/My-Data-Engineering-Journey-9371397b765940cabf5dc38c2402b763
