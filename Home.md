@@ -4,7 +4,7 @@ Topics of Data Engineering-
 
 - [SQL](https://github.com/rajeev99/ReStart/wiki/SQL-Related-Topics)
 - [NOSQL/MongoDB](https://github.com/rajeev99/ReStart/wiki/Mongo-DB-Notes)
-- [Git Commands]
+- [Git Commands](https://github.com/rajeev99/ReStart/wiki/Git)
 - Distributed Storage Fundamentals
 - Distributed Processing Fundamentals
 - Apache Spark
