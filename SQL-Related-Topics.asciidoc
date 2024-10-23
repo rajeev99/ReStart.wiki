@@ -5,3 +5,10 @@ a. RANK
 b. DENSE_RANK
 c. LEAD
 d. LEG
+
+## 2. CTE and Recursive CTE
+
+## 3. Comparison between MySQL, SQL Server, Oracle
+
+## 4. Conversion Functions
+
