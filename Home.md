@@ -6,7 +6,7 @@ Topics of Data Engineering-
 - [NOSQL/MongoDB](https://github.com/rajeev99/ReStart/wiki/Mongo-DB-Notes)
 - [Git Commands](https://github.com/rajeev99/ReStart/wiki/Git)
 - Distributed Storage Fundamentals
-- Distributed Processing Fundamentals
+- [Distributed Processing Fundamentals](https://github.com/rajeev99/ReStart/wiki/Distributed-Processing-Fundamentals)
 - Apache Spark
 - Azure Databricks
 - Azure Datafactory (for ingestion)
